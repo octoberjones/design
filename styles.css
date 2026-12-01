@@ -105,20 +105,7 @@ p{
     align-items: center;
 }
 /* Image grid styles */
-.work-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 150px);  /* column width = circle size */
-  gap: 24px;
-  justify-content: center;                  /* centers the grid on the page */
-}
 
-.work-grid img {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;     /* makes it a circle */
-  object-fit: cover;      /* crops to fill the circle instead of squishing */
-  display: block;
-}
             .image-grid {
                 display: grid;
                 grid-template-columns: repeat(5, 1fr);
@@ -149,6 +136,28 @@ p{
                 background-image: url(images/green_background_pattern.svg);
                 background-size: 100%;
             }
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);  /* column width = circle size */
+  gap: 24px;
+  justify-content: center;                  /* centers the grid on the page */
+}
+
+.work-grid img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;     /* makes it a circle */
+  object-fit: cover;      /* crops to fill the circle instead of squishing */
+  display: block;
+}
+            .work-grid a:hover img {
+                transform: scale(1.08);
+                box-shadow: 0 0.6em 1.2em rgba(0, 0, 0, 0.25);
+            }
+@media (max-width: 500px) {
+  .work-grid { grid-template-columns: repeat(3, 90px); gap: 12px; }
+  .work-grid img { width: 90px; height: 90px; }
+}
             .four-image-grid {
                 display: grid;
                 grid-template-columns: repeat(4, 1fr);
