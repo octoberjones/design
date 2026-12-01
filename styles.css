@@ -105,6 +105,18 @@ p{
     align-items: center;
 }
 /* Image grid styles */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.work-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* makes every cell the same shape */
+  object-fit: cover;     /* crops instead of stretching */
+  display: block;
+}
             .image-grid {
                 display: grid;
                 grid-template-columns: repeat(5, 1fr);
