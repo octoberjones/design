@@ -107,14 +107,16 @@ p{
 /* Image grid styles */
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3, 150px);  /* column width = circle size */
+  gap: 24px;
+  justify-content: center;                  /* centers the grid on the page */
 }
 
 .work-grid img {
-  width: 100%;
-  aspect-ratio: 1 / 1;   /* makes every cell the same shape */
-  object-fit: cover;     /* crops instead of stretching */
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;     /* makes it a circle */
+  object-fit: cover;      /* crops to fill the circle instead of squishing */
   display: block;
 }
             .image-grid {
